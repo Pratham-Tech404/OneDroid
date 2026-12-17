@@ -1,3 +1,25 @@
+# OneDroid
+
+**One app. Multiple operating-system environments.**
+
+OneDroid combines the existing OneOS Android guest-system pipeline with the
+iDroid iOS compatibility backend. The Android families currently represented
+by the OneOS profiles include Nothing OS, OxygenOS, HyperOS, Stock Android /
+Pixel, OriginOS, and ColorOS. iOS firmware is handled separately through
+iDroid's IPSW and `ikernel` pipeline.
+
+The iDroid source is pinned at [`modules/idroid`](modules/idroid) as a
+submodule. The shared platform registry and integration status are documented
+in [the OneDroid architecture guide](docs/onedroid-architecture.md).
+
+**Integration status:** the OneDroid repository and shared platform registry
+are in place. The iDroid source is imported, but its setup, native libraries,
+and runtime lifecycle have not yet been embedded into the OneDroid APK. The
+Android guest backend retains OneOS's existing root requirement. Do not read
+the platform list as a claim that every OS build works on every phone.
+
+---
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="images/banner-dark-2x.png">
